@@ -1,0 +1,565 @@
+
+Running 36 tests using 4 workers
+
+  ✓   1 [setup] › tests/setup/auth.setup.ts:10:1 › authenticate as standard user (617ms)
+  ✓   5 [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: standard_user › shopping › sorting by price works without errors @regression (726ms)
+  ✓   3 [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: standard_user › login finishes quickly @regression (749ms)
+  ✓   4 [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: standard_user › shopping › products show the correct names and prices @regression (760ms)
+  ✓   2 [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: standard_user › shopping › every product has its own image @regression (772ms)
+  ✓   9 [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: problem_user › login finishes quickly @regression (613ms)
+  ✓   6 [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: standard_user › shopping › all products can be added to the cart @regression (822ms)
+  ✓   8 [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: standard_user › shopping › checkout accepts the customer data and completes @regression (908ms)
+  ✓   7 [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: standard_user › shopping › products in the cart can be removed again @regression (1.1s)
+  ✘  10 [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: problem_user › shopping › every product has its own image @regression (608ms)
+  ✓  11 [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: problem_user › shopping › products show the correct names and prices @regression (656ms)
+  ✘  12 [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: problem_user › shopping › sorting by price works without errors @regression (625ms)
+  ✘  13 [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: problem_user › shopping › all products can be added to the cart @regression (6.0s)
+  ✘  16 [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: performance_glitch_user › login finishes quickly @regression (5.8s)
+  ✘  15 [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: problem_user › shopping › products in the cart can be removed again @regression (6.4s)
+  ✓  17 [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: performance_glitch_user › shopping › every product has its own image @regression (5.9s)
+  ✓  18 [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: performance_glitch_user › shopping › products show the correct names and prices @regression (5.8s)
+  ✘  14 [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: problem_user › shopping › checkout accepts the customer data and completes @regression (16.3s)
+  ✓  20 [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: performance_glitch_user › shopping › all products can be added to the cart @regression (5.9s)
+  ✓  19 [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: performance_glitch_user › shopping › sorting by price works without errors @regression (11.3s)
+  ✓  23 [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: error_user › login finishes quickly @regression (507ms)
+  ✓  21 [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: performance_glitch_user › shopping › products in the cart can be removed again @regression (6.0s)
+  ✓  24 [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: error_user › shopping › every product has its own image @regression (504ms)
+  ✓  25 [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: error_user › shopping › products show the correct names and prices @regression (519ms)
+  ✘  26 [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: error_user › shopping › sorting by price works without errors @regression (558ms)
+  ✓  22 [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: performance_glitch_user › shopping › checkout accepts the customer data and completes @regression (5.7s)
+  ✓  30 [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: visual_user › login finishes quickly @regression (403ms)
+  ✓  31 [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: visual_user › shopping › every product has its own image @regression (392ms)
+  ✘  32 [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: visual_user › shopping › products show the correct names and prices @regression (493ms)
+  ✘  33 [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: visual_user › shopping › sorting by price works without errors @regression (778ms)
+  ✘  27 [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: error_user › shopping › all products can be added to the cart @regression (6.1s)
+  ✘  28 [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: error_user › shopping › products in the cart can be removed again @regression (6.2s)
+  ✓  34 [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: visual_user › shopping › all products can be added to the cart @regression (874ms)
+  ✓  36 [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: visual_user › shopping › checkout accepts the customer data and completes @regression (752ms)
+  ✓  35 [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: visual_user › shopping › products in the cart can be removed again @regression (1.0s)
+  ✘  29 [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: error_user › shopping › checkout accepts the customer data and completes @regression (10.9s)
+
+
+  1) [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: problem_user › shopping › every product has its own image @regression 
+
+    Error: image sources: /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 6
+    Received: 1
+
+      57 |
+      58 |         expect(sources).toHaveLength(PRODUCT_NAMES.length);
+    > 59 |         expect(new Set(sources).size, `image sources: ${sources.join(', ')}`).toBe(PRODUCT_NAMES.length);
+         |                                                                               ^
+      60 |       });
+      61 |
+      62 |       test('products show the correct names and prices', { tag: '@regression' }, async ({ inventoryPage }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:59:79
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-46dbf-y-product-has-its-own-image-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-46dbf-y-product-has-its-own-image-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-p-46dbf-y-product-has-its-own-image-chromium/error-context.md
+
+  2) [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: problem_user › shopping › sorting by price works without errors @regression 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 3
+
+      Array [
+    -   7.99,
+    +   29.99,
+        9.99,
+    -   15.99,
+        15.99,
+    -   29.99,
+        49.99,
+    +   7.99,
+    +   15.99,
+      ]
+
+      80 |
+      81 |         expect.soft(dialogs, 'unexpected pop-up dialogs').toEqual([]);
+    > 82 |         expect(prices).toEqual([...prices].sort((a, b) => a - b));
+         |                        ^
+      83 |       });
+      84 |
+      85 |       test('all products can be added to the cart', { tag: '@regression' }, async ({ inventoryPage }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:82:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-1b375--price-works-without-errors-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-1b375--price-works-without-errors-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-p-1b375--price-works-without-errors-chromium/error-context.md
+
+  3) [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: problem_user › shopping › all products can be added to the cart @regression 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('shopping-cart-badge')
+    Expected: "6"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" getByTestId('shopping-cart-badge') with timeout 5000ms
+      - waiting for getByTestId('shopping-cart-badge')
+        14 × locator resolved to <span class="shopping_cart_badge" data-test="shopping-cart-badge">3</span>
+           - unexpected value "3"
+
+
+      88 |         await inventoryPage.addToCart(...PRODUCT_NAMES);
+      89 |
+    > 90 |         await expect(inventoryPage.cartBadge).toHaveText(String(PRODUCT_NAMES.length));
+         |                                               ^
+      91 |       });
+      92 |
+      93 |       test('products in the cart can be removed again', { tag: '@regression' }, async ({ inventoryPage }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:90:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-084bf-ts-can-be-added-to-the-cart-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-084bf-ts-can-be-added-to-the-cart-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-p-084bf-ts-can-be-added-to-the-cart-chromium/error-context.md
+
+  4) [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: problem_user › shopping › products in the cart can be removed again @regression 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('shopping-cart-badge')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('shopping-cart-badge') with timeout 5000ms
+      - waiting for getByTestId('shopping-cart-badge')
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      103 |         }
+      104 |
+    > 105 |         await expect(inventoryPage.cartBadge).toHaveCount(0);
+          |                                               ^
+      106 |       });
+      107 |
+      108 |       test('checkout accepts the customer data and completes', { tag: '@regression' }, async ({
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:105:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-9594d-e-cart-can-be-removed-again-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-9594d-e-cart-can-be-removed-again-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-p-9594d-e-cart-can-be-removed-again-chromium/error-context.md
+
+  5) [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: problem_user › shopping › checkout accepts the customer data and completes @regression 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByTestId('firstName')
+    Expected: "Erika"
+    Received: "Mustermann"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "soft toHaveValue" getByTestId('firstName') with timeout 5000ms
+      - waiting for getByTestId('firstName')
+        14 × locator resolved to <input type="text" id="first-name" name="firstName" autocorrect="off" value="Mustermann" data-test="firstName" autocapitalize="none" aria-label="First Name" placeholder="First Name" class="input_error form_input"/>
+           - unexpected value "Mustermann"
+
+
+      122 |
+      123 |         // Every field must keep what was typed into it.
+    > 124 |         await expect.soft(checkoutPage.firstNameInput).toHaveValue(VALID_CUSTOMER.firstName);
+          |                                                        ^
+      125 |         await expect.soft(checkoutPage.lastNameInput).toHaveValue(VALID_CUSTOMER.lastName);
+      126 |         await expect.soft(checkoutPage.postalCodeInput).toHaveValue(VALID_CUSTOMER.postalCode);
+      127 |
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:124:56
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByTestId('lastName')
+    Expected: "Mustermann"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "soft toHaveValue" getByTestId('lastName') with timeout 5000ms
+      - waiting for getByTestId('lastName')
+        14 × locator resolved to <input value="" type="text" id="last-name" name="lastName" autocorrect="off" data-test="lastName" autocapitalize="none" aria-label="Last Name" placeholder="Last Name" class="input_error form_input"/>
+           - unexpected value ""
+
+
+      123 |         // Every field must keep what was typed into it.
+      124 |         await expect.soft(checkoutPage.firstNameInput).toHaveValue(VALID_CUSTOMER.firstName);
+    > 125 |         await expect.soft(checkoutPage.lastNameInput).toHaveValue(VALID_CUSTOMER.lastName);
+          |                                                       ^
+      126 |         await expect.soft(checkoutPage.postalCodeInput).toHaveValue(VALID_CUSTOMER.postalCode);
+      127 |
+      128 |         await checkoutPage.continueButton.click();
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:125:55
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('finish')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('finish') with timeout 5000ms
+      - waiting for getByTestId('finish')
+
+
+      127 |
+      128 |         await checkoutPage.continueButton.click();
+    > 129 |         await expect(checkoutPage.finishButton).toBeVisible();
+          |                                                 ^
+      130 |         await checkoutPage.finish();
+      131 |
+      132 |         await expect(checkoutPage.completeHeader).toHaveText('Thank you for your order!');
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:129:49
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-c7a8e-customer-data-and-completes-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-c7a8e-customer-data-and-completes-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-p-c7a8e-customer-data-and-completes-chromium/error-context.md
+
+  6) [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: performance_glitch_user › login finishes quickly @regression 
+
+    Error: login took 5214 ms until products were visible
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 3000
+    Received:   5214
+
+      39 |
+      40 |       const elapsed = Date.now() - start;
+    > 41 |       expect(elapsed, `login took ${elapsed} ms until products were visible`).toBeLessThan(LOGIN_BUDGET_MS);
+         |                                                                               ^
+      42 |     });
+      43 |
+      44 |     test.describe('shopping', () => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:41:79
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-338d7-user-login-finishes-quickly-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-p-338d7-user-login-finishes-quickly-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-p-338d7-user-login-finishes-quickly-chromium/error-context.md
+
+  7) [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: error_user › shopping › sorting by price works without errors @regression 
+
+    Error: unexpected pop-up dialogs
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "Sorting is broken! This error has been reported to Backtrace.",
+    + ]
+
+      79 |         const prices = await inventoryPage.getPrices();
+      80 |
+    > 81 |         expect.soft(dialogs, 'unexpected pop-up dialogs').toEqual([]);
+         |                                                           ^
+      82 |         expect(prices).toEqual([...prices].sort((a, b) => a - b));
+      83 |       });
+      84 |
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:81:59
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 3
+
+      Array [
+    -   7.99,
+    +   29.99,
+        9.99,
+    -   15.99,
+        15.99,
+    -   29.99,
+        49.99,
+    +   7.99,
+    +   15.99,
+      ]
+
+      80 |
+      81 |         expect.soft(dialogs, 'unexpected pop-up dialogs').toEqual([]);
+    > 82 |         expect(prices).toEqual([...prices].sort((a, b) => a - b));
+         |                        ^
+      83 |       });
+      84 |
+      85 |       test('all products can be added to the cart', { tag: '@regression' }, async ({ inventoryPage }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:82:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-6f0ba--price-works-without-errors-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-6f0ba--price-works-without-errors-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-e-6f0ba--price-works-without-errors-chromium/error-context.md
+
+  8) [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: error_user › shopping › all products can be added to the cart @regression 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('shopping-cart-badge')
+    Expected: "6"
+    Received: "3"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" getByTestId('shopping-cart-badge') with timeout 5000ms
+      - waiting for getByTestId('shopping-cart-badge')
+        14 × locator resolved to <span class="shopping_cart_badge" data-test="shopping-cart-badge">3</span>
+           - unexpected value "3"
+
+
+      88 |         await inventoryPage.addToCart(...PRODUCT_NAMES);
+      89 |
+    > 90 |         await expect(inventoryPage.cartBadge).toHaveText(String(PRODUCT_NAMES.length));
+         |                                               ^
+      91 |       });
+      92 |
+      93 |       test('products in the cart can be removed again', { tag: '@regression' }, async ({ inventoryPage }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:90:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-80972-ts-can-be-added-to-the-cart-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-80972-ts-can-be-added-to-the-cart-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-e-80972-ts-can-be-added-to-the-cart-chromium/error-context.md
+
+  9) [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: error_user › shopping › products in the cart can be removed again @regression 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('shopping-cart-badge')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('shopping-cart-badge') with timeout 5000ms
+      - waiting for getByTestId('shopping-cart-badge')
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      103 |         }
+      104 |
+    > 105 |         await expect(inventoryPage.cartBadge).toHaveCount(0);
+          |                                               ^
+      106 |       });
+      107 |
+      108 |       test('checkout accepts the customer data and completes', { tag: '@regression' }, async ({
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:105:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-39a7b-e-cart-can-be-removed-again-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-39a7b-e-cart-can-be-removed-again-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-e-39a7b-e-cart-can-be-removed-again-chromium/error-context.md
+
+  10) [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: error_user › shopping › checkout accepts the customer data and completes @regression 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByTestId('lastName')
+    Expected: "Mustermann"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "soft toHaveValue" getByTestId('lastName') with timeout 5000ms
+      - waiting for getByTestId('lastName')
+        14 × locator resolved to <input value="" type="text" id="last-name" name="lastName" autocorrect="off" data-test="lastName" autocapitalize="none" aria-label="Last Name" placeholder="Last Name" class="input_error form_input"/>
+           - unexpected value ""
+
+
+      123 |         // Every field must keep what was typed into it.
+      124 |         await expect.soft(checkoutPage.firstNameInput).toHaveValue(VALID_CUSTOMER.firstName);
+    > 125 |         await expect.soft(checkoutPage.lastNameInput).toHaveValue(VALID_CUSTOMER.lastName);
+          |                                                       ^
+      126 |         await expect.soft(checkoutPage.postalCodeInput).toHaveValue(VALID_CUSTOMER.postalCode);
+      127 |
+      128 |         await checkoutPage.continueButton.click();
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:125:55
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByTestId('complete-header')
+    Expected: "Thank you for your order!"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByTestId('complete-header') with timeout 5000ms
+      - waiting for getByTestId('complete-header')
+
+
+      130 |         await checkoutPage.finish();
+      131 |
+    > 132 |         await expect(checkoutPage.completeHeader).toHaveText('Thank you for your order!');
+          |                                                   ^
+      133 |       });
+      134 |     });
+      135 |   });
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:132:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-d23e7-customer-data-and-completes-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-e-d23e7-customer-data-and-completes-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-e-d23e7-customer-data-and-completes-chromium/error-context.md
+
+  11) [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: visual_user › shopping › products show the correct names and prices @regression 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 6
+    + Received  + 6
+
+      Object {
+    -   "Sauce Labs Backpack": 29.99,
+    -   "Sauce Labs Bike Light": 9.99,
+    -   "Sauce Labs Bolt T-Shirt": 15.99,
+    -   "Sauce Labs Fleece Jacket": 49.99,
+    -   "Sauce Labs Onesie": 7.99,
+    -   "Test.allTheThings() T-Shirt (Red)": 15.99,
+    +   "Sauce Labs Backpack": 78.15,
+    +   "Sauce Labs Bike Light": 30.53,
+    +   "Sauce Labs Bolt T-Shirt": 28.07,
+    +   "Sauce Labs Fleece Jacket": 65.47,
+    +   "Sauce Labs Onesie": 53.78,
+    +   "Test.allTheThings() T-Shirt (Red)": 27.22,
+      }
+
+      63 |         markKnownDefect(userKey, 'catalog');
+      64 |
+    > 65 |         expect(await inventoryPage.getCatalog()).toEqual(CATALOG);
+         |                                                  ^
+      66 |       });
+      67 |
+      68 |       test('sorting by price works without errors', { tag: '@regression' }, async ({ inventoryPage, page }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:65:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-v-b6368-he-correct-names-and-prices-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-v-b6368-he-correct-names-and-prices-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-v-b6368-he-correct-names-and-prices-chromium/error-context.md
+
+  12) [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: visual_user › shopping › sorting by price works without errors @regression 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+      Array [
+    -   16.39,
+        30.07,
+        41.42,
+        44.85,
+        45.29,
+        94.83,
+    +   16.39,
+      ]
+
+      80 |
+      81 |         expect.soft(dialogs, 'unexpected pop-up dialogs').toEqual([]);
+    > 82 |         expect(prices).toEqual([...prices].sort((a, b) => a - b));
+         |                        ^
+      83 |       });
+      84 |
+      85 |       test('all products can be added to the cart', { tag: '@regression' }, async ({ inventoryPage }) => {
+        at /Users/sabidi/Downloads/github_testing_projects/playwright-e2e-framework/tests/e2e/user-types.spec.ts:82:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-v-0700b--price-works-without-errors-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/e2e-user-types-User-type-v-0700b--price-works-without-errors-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e-user-types-User-type-v-0700b--price-works-without-errors-chromium/error-context.md
+
+  12 failed
+    [chromium] › tests/e2e/user-types.spec.ts:53:7 › User type: problem_user › shopping › every product has its own image @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: problem_user › shopping › sorting by price works without errors @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: problem_user › shopping › all products can be added to the cart @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: problem_user › shopping › products in the cart can be removed again @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: problem_user › shopping › checkout accepts the customer data and completes @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:31:5 › User type: performance_glitch_user › login finishes quickly @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: error_user › shopping › sorting by price works without errors @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:85:7 › User type: error_user › shopping › all products can be added to the cart @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:93:7 › User type: error_user › shopping › products in the cart can be removed again @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:108:7 › User type: error_user › shopping › checkout accepts the customer data and completes @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:62:7 › User type: visual_user › shopping › products show the correct names and prices @regression 
+    [chromium] › tests/e2e/user-types.spec.ts:68:7 › User type: visual_user › shopping › sorting by price works without errors @regression 
+  24 passed (34.3s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m

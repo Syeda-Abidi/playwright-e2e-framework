@@ -88,6 +88,17 @@ While writing the product detail tests I reviewed `inventory-item.html?id=3` ("T
 
 How check 2 works: the test draws the product photo onto a small canvas in the browser, reads its pixels, ignores grey and dark pixels, and takes the median hue of the coloured ones. The photo passes if that hue is within ±8° of red. The tolerance is a documented threshold (`RED_TOLERANCE` in the spec) and would be agreed with design in a real team.
 
+### Findings per user type
+
+The same 7 checks run for every Sauce Demo user. `standard_user` is the control (all checks pass), so a failure for another user is a finding. Findings are recorded in `src/data/known-defects.ts` as expected failures.
+
+| User | Finding |
+|---|---|
+| `problem_user` | All products show the same placeholder image; sorting does nothing; only 3 of 6 products can be added to the cart and one cannot be removed; in checkout the last name is typed into the first-name field |
+| `error_user` | Sorting shows a "Sorting is broken!" alert; only 3 of 6 products can be added and one cannot be removed; the last-name field stays empty and the order is not confirmed |
+| `performance_glitch_user` | Products appear about 5.2 s after login (normal: under 1 s) and sorting takes about 6 s more than for a normal user |
+| `visual_user` | All prices are wrong and change on every page load; the sort order is therefore wrong |
+
 ## Roadmap
 
 - [ ] Visual regression tests with `toHaveScreenshot()`

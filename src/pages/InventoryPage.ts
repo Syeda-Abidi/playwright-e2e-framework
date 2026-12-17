@@ -7,6 +7,8 @@ export class InventoryPage extends BasePage {
   readonly items: Locator;
   readonly itemNames: Locator;
   readonly itemPrices: Locator;
+  readonly itemImages: Locator;
+  readonly removeButtons: Locator;
   readonly sortSelect: Locator;
 
   constructor(page: Page) {
@@ -14,6 +16,8 @@ export class InventoryPage extends BasePage {
     this.items = page.getByTestId('inventory-item');
     this.itemNames = page.getByTestId('inventory-item-name');
     this.itemPrices = page.getByTestId('inventory-item-price');
+    this.itemImages = page.locator('img.inventory_item_img');
+    this.removeButtons = page.getByRole('button', { name: 'Remove' });
     this.sortSelect = page.getByTestId('product-sort-container');
   }
 
@@ -51,5 +55,16 @@ export class InventoryPage extends BasePage {
   async getPrices(): Promise<number[]> {
     const texts = await this.itemPrices.allTextContents();
     return texts.map((t) => Number(t.replace('$', '')));
+  }
+
+  /** The product list as { name: price }, so it can be compared with the expected catalog. */
+  async getCatalog(): Promise<Record<string, number>> {
+    const names = await this.getNames();
+    const prices = await this.getPrices();
+    return Object.fromEntries(names.map((name, i) => [name, prices[i]]));
+  }
+
+  async getImageSources(): Promise<(string | null)[]> {
+    return this.itemImages.evaluateAll((imgs) => imgs.map((img) => img.getAttribute('src')));
   }
 }
