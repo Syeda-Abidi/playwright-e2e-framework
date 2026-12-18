@@ -22,7 +22,7 @@ It shows how I structure UI automation for real teams: maintainable page objects
 | Data-driven | Negative login and checkout cases generated from data tables |
 | Known defects | Findings on the demo app documented as expected-failure tests (`test.fail`), so CI stays green until the bug is fixed |
 | Visual data checks | Image colour analysis in the browser (canvas pixel sampling) to verify a product photo matches its title |
-| Cross-browser | Chromium and mobile (Pixel 7) locally; Firefox additionally in CI (Linux) |
+| Cross-browser | Cross-browser | Chromium, Firefox and mobile (Pixel 7) projects |
 | Test selection | Tags `@smoke` and `@regression`, run with `--grep` |
 | Debugging | Trace on first retry, screenshot and video on failure |
 | CI/CD | GitHub Actions: lint → typecheck → sharded tests → merged HTML report → GitHub Pages; nightly schedule |
@@ -99,18 +99,24 @@ The same 7 checks run for every Sauce Demo user. `standard_user` is the control 
 | `performance_glitch_user` | Products appear about 5.2 s after login (normal: under 1 s) and sorting takes about 6 s more than for a normal user |
 | `visual_user` | All prices are wrong and change on every page load; the sort order is therefore wrong |
 
-## Roadmap
+## Troubleshooting
 
-- [ ] Visual regression tests with `toHaveScreenshot()`
-- [ ] Accessibility checks with `@axe-core/playwright`
-- [ ] API-level setup (seed data through API instead of UI)
-- [ ] Allure reporting
+**Firefox does not start on macOS** (`browserType.launch: Failed to launch the browser process`, or Firefox shows "Profile Missing"):
+Firefox could not access its temporary profile folder. On macOS 27 this was fixed by giving the terminal app
+access to files in System Settings → Privacy & Security → Full Disk Access → switch on your terminal app (Terminal, iTerm or VS Code). Restart the terminal and run the tests again.
 
 ## How this was built
 
 I designed the test strategy and reviewed, ran and debugged every test myself, including the triage
 of the demo-app findings. I used Claude (Anthropic) as a pair-programming assistant for scaffolding
 code, CI configuration and documentation.
+
+## Roadmap
+
+- [ ] Visual regression tests with `toHaveScreenshot()`
+- [ ] Accessibility checks with `@axe-core/playwright`
+- [ ] API-level setup (seed data through API instead of UI)
+- [ ] Allure reporting
 
 ## Author
 

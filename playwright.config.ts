@@ -37,15 +37,11 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'], storageState: STORAGE_STATE },
       dependencies: ['setup'],
     },
-    ...(isCI
-      ? [
-          {
-            name: 'firefox',
-            use: { ...devices['Desktop Firefox'], storageState: STORAGE_STATE },
-            dependencies: ['setup'],
-          },
-        ]
-      : []),
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'], storageState: STORAGE_STATE },
+      dependencies: ['setup'],
+    },
     {
       name: 'mobile-chrome',
       use: { ...devices['Pixel 7'], storageState: STORAGE_STATE },
