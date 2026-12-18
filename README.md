@@ -106,6 +106,12 @@ The same 7 checks run for every Sauce Demo user. `standard_user` is the control 
 - [ ] API-level setup (seed data through API instead of UI)
 - [ ] Allure reporting
 
+## How this was built
+
+I designed the test strategy and reviewed, ran and debugged every test myself, including the triage
+of the demo-app findings. I used Claude (Anthropic) as a pair-programming assistant for scaffolding
+code, CI configuration and documentation.
+
 ## Author
 
 **Syeda Abidi**, Senior QA & Test Automation Lead · [LinkedIn](https://www.linkedin.com/in/syeda-abidi/)
